@@ -5,7 +5,7 @@ import path from 'node:path';
 
 const root = path.join(import.meta.dirname, '..'), port = +process.env.PORT || 4666;
 const TYPE = { html: 'text/html', css: 'text/css', mjs: 'text/javascript', json: 'application/json', svg: 'image/svg+xml', png: 'image/png' };
-const file = url => (url === '/' ? 'site/index.html' : /^\/(style\.css|icon\.svg|preview\.png|app\.mjs|scene\.mjs)$/.test(url) ? 'site' + url : /^\/(src\/[a-z]+\.mjs|data\/(dictionary|ru-morph|ru-guess|auto)\.json)$/.test(url) ? url.slice(1) : null);
+const file = url => (url === '/' ? 'site/index.html' : /^\/(style\.css|icon\.svg|preview\.png|app\.mjs|scene\.mjs|stats\.mjs)$/.test(url) ? 'site' + url : /^\/(src\/[a-z]+\.mjs|data\/(dictionary|ru-morph|ru-guess|auto)\.json)$/.test(url) ? url.slice(1) : null);
 
 http.createServer((req, res) => {
   const send = (code, type, body) => { res.writeHead(code, { 'content-type': type + (type === 'image/png' ? '' : '; charset=utf-8'), 'cache-control': 'no-store' }); res.end(body); };

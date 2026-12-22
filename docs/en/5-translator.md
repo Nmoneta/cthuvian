@@ -2,7 +2,7 @@
 
 Open https://nmoneta.github.io/cthuvian/. To run your own copy, use `npm start` and open http://localhost:4666.
 
-Translation happens inside the browser. The text you type is not sent anywhere.
+Translation happens inside the browser. The text you type is not sent anywhere. The public page counts visits and button presses with GoatCounter, without cookies; copies of the site do not.
 
 ## What it does
 

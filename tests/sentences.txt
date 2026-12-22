@@ -1,0 +1,34 @@
+# язык|предложение|ожидаемый перевод. Первые — примеры из документации.
+ru|Ведьма варила в котле чёрное зелье.|Yethra ghorb'nagl mnag glugh'og ah'bulg.
+ru|Коты ведьмы видят звёзды.|Yethra'ya mraw'or zyar'orog ilth.
+ru|Я не сплю.|Gho ug'fhtagn.
+ru|Луна спит вечно.|Lhun ph'fhtagn.
+ru|Не открывай!|N'ug'gai!
+ru|Я ведьма.|Gho yethra nglui.
+ru|Я хотела купить котёл.|Gho ghorb'og khag ah'yaur.
+ru|Где твой кот?|Eh lha'ya mraw zhau'nagl nglui?
+ru|Ведьма, которая не спит, видит звёзды.|Yethra, kha ug'fhtagn, zyar'orog ilth.
+ru|Если ты откроешь книгу, ты умрёшь.|Zhul lha thlag'og oth'gai, lha oth'mglw.
+ru|Зелье сварено.|Glugh bulg'nafh nglui.
+ru|Купить|N'khag
+ru|Продать|N'ghekh
+ru|Книга ведьмы|Yethra'ya thlag
+ru|три кота|thla mraw
+ru|Спальня|Fhtagn'wgah
+ru|Ктулху спит в доме Р'льеха.|Cthulhu R'lyeh wgah'nagl fhtagn.
+ru|больше|thro
+ru|самый большой|ogh thro ghol
+ru|магический|magh'nafh
+en|The witch brewed a black potion in the cauldron.|Yethra ghorb'nagl mnag glugh'og ah'bulg.
+en|The witch's cats see the stars.|Yethra'ya mraw'or zyar'orog ilth.
+en|I do not sleep.|Gho ug'fhtagn.
+en|Where is your cat?|Eh lha'ya mraw zhau'nagl nglui?
+en|I wanted to buy a cauldron.|Gho ghorb'og khag ah'yaur.
+en|Buy|N'khag
+# Путаница похожих форм: слово должно узнаваться само, а не как форма соседнего
+ru|Банка супа.|Mnaun'ya dlaud.
+ru|Деньги из банка.|Mraugn'or mrerl'ulh.
+ru|Кот сел на стул.|Mraw rhod'ai ah'giln.
+ru|Страж ворот спит.|Yeg'orya yaign'nog fhtagn.
+ru|Метла стоит 50 монет.|Ghraig 50 burb'og lhaun.
+ru|Метла стоит в углу.|Ghraig bakh'nagl tuzogn.

@@ -1,0 +1,26 @@
+#Short labels
+Open
+Close
+Save
+Settings
+Page 5
+Press to continue
+The door is closed
+The potion is ready!
+#Conversation
+I have a black cat.
+Where is my hat?
+Do not wake the ancient god!
+Who stole my broom?
+You can not feed the cat after midnight.
+#Spells
+Let the water become blood!
+Sleep forever, old king.
+Moon, give me power!
+#The legend of the first witch
+The old witch lived in a dark forest.
+Every night she brewed a potion.
+Her cat saw the stars and heard the voice of the sea.
+One day the witch opened a forbidden book.
+The ancient god woke up.
+He gave power to the witch, but took her sleep.

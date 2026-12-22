@@ -1,0 +1,27 @@
+// Слова, без которых переводчик путал форму с другим словом: «банка» читалась как «банк», «сел» как «село».
+// Файл стоит раньше 11-extra: при полном равенстве («в банке») выигрывает слово, которое раньше.
+## n game thing
+банка=jar ; звонок=doorbell ; раздел=section ; стрелка=pointer ; дуло=muzzle ; уха=fish soup~рыба+суп ; жаркое=roast ; вертел=skewer ; шило=awl ; паром=ferry ; граната=grenade ; копия=copy ; рубль=ruble ; судно=vessel ; багор=boathook ; груз=cargo ; ноша=burden ; ров=moat ; покои=chambers ; трусы=underpants ; тест=test
+## n game beast
+рой=swarm ; тля=aphid ; рыло=snout ; туша=carcass ; руно=fleece ; пушок=fluff ; прядь=strand
+## n game earth
+суша=dry land ; пекло=inferno ; светило=luminary
+## n game mind
+дама=lady ; полк=regiment ; право=legal right ; вызов=challenge ; тон=tone ; укол=injection ; клич=battle cry
+## n concept act lui
+запрет=ban,prohibition~запрещать ; вой=howling~выть ; лай=barking~лаять ; стон=moaning~стонать ; побег=escape~убегать ; обман=deception~обманывать ; полив=watering~поливать
+## v witch act
+садиться,сесть=sit down ; вылетать,вылететь=fly out ; перевозить,перевезти=transport ; развивать,развить=develop ; поить,напоить=give drink
+// Частые слова, которых не хватало в первой версии
+## n game thing
+кружка=mug ; пакет,пачка=packet ; горсть=handful ; ручка=handle
+## n service mind
+шаг=footstep ; пространство=expanse ; мечта=aspiration
+## v witch act
+принимать,принять=accept ; наступать,наступить=set in ; разбивать,разбить=smash ; прекращать,прекратить,переставать,перестать=cease ; оказываться,оказаться=turn out ; ронять,уронить=let fall ; доставать,достать=fetch ; готовить,приготовить=cook ; убирать,убрать=tidy up ; доставлять,доставить=deliver ; зажигать,зажечь=kindle ; отнимать,отнять=take away ; отдавать,отдать=hand over ; одалживать,одолжить=lend ; уставать,устать=get tired ; попадать,попасть=end up ; успевать,успеть=manage ; угощать,угостить=treat
+## v witch mind
+болтать,поболтать=chat ; поздравлять,поздравить=congratulate ; удивлять,удивить=surprise ; радовать,обрадовать=gladden ; обижать,обидеть=offend ; обижаться,обидеться=take offence ; называть,назвать=name
+## d service mind
+вдвое=twofold ; втрое=threefold ; трижды=thrice ; недавно=recently ; рядом=nearby ; направо=to the right~правый:ai ; налево=to the left~левый:ai ; справа=on the right~правый:nagl ; слева=on the left~левый:nagl ; наверху=upstairs~верх:nagl ; внизу=downstairs~низ:nagl
+## i service mind
+извини,извините,простите=sorry

@@ -1,0 +1,14 @@
+# Python and Node
+.venv/
+__pycache__/
+node_modules/
+
+# Built site
+dist/
+
+# Words coined from what you type into the local page
+data/auto.json
+
+# Local editor settings
+.claude/
+.DS_Store

@@ -1,0 +1,33 @@
+// Базовые слова. Закреплены, не менять.
+// Формат: русский,синоним=english,synonym  дальше =слово (задано вручную) или ~корень:суффикс / ~корень+корень (собрано)
+// Заголовок раздела: ## часть-речи тема звук [суффикс]
+## n nature sky
+луна=moon=lhun ; звезда=star=zyar ; небо=sky,heaven=zyoth ; ночь=night=nokh
+## n nature water
+море=sea=margh ; вода=water=wath
+## n nature earth
+земля=earth,land,ground=durgh ; лес=forest,wood=ghral ; огонь,костёр=fire=fhar
+## n nature beast
+кот,кошка=cat=mraw
+## n witch magic
+ведьма=witch=yethra ; магия,волшебство,колдовство=magic,sorcery=magh ; зелье=potion=glugh ; котёл=cauldron=ghorb
+## n things thing
+книга=book=thlag ; дом=house,home=wgah
+## n human body
+кровь=blood=khra ; глаз=eye=uln
+## n game thing
+уровень=level=drul
+## v verbs act
+спать,поспать=sleep=fhtagn ; умирать,умереть=die=mglw ; быть,стать,становиться=be,become=nglui ; варить,сварить=brew,boil=bulg ; покупать,купить=buy,purchase=khag ; продавать,продать=sell=ghekh ; идти,пойти,ходить=go,walk=gha ; открывать,открыть=open=gai ; закрывать,закрыть=close,shut=mogh ; видеть,увидеть=see=ilth ; знать,узнать=know=noth ; говорить,сказать=speak,say,tell=rhogn ; давать,дать=give=lyar ; брать,взять=take=kragh ; жить=live=wulth ; хотеть,захотеть=want=yaur ; мочь,смочь=can=thur ; долженствовать=must,should=drogh
+## n concept time
+сон=sleep,dream=fhtagn ; смерть=death=mglw
+## a quality mind
+большой=big,large,great=ghol ; маленький,малый=small,little=nith ; старый=old=uth ; новый=new=nyi ; чёрный=black=mnag ; белый=white=lhin ; красный=red=khor ; хороший=good=yala ; плохой=bad=gruth ; сильный=strong=krog ; много=many,much=mau ; весь=all,whole=ogh ; более=more=thro
+## r service mind
+я=i=gho ; ты=you=lha ; он=he=rhe ; это=this=hai ; то=that=hau ; кто=who=zhai ; что=what=zhau ; который=which=kha
+## c service mind
+и=and=uh ; или=or=ith ; но=but=nagh ; если=if=zhul ; потому что=because=thoh ; ли=question=eh
+## i service mind
+да,истинно=yes,truly=hah ; нет=no=ug
+## m concept mind
+ноль=zero=ogn ; один=one=ngi ; два=two=yuth ; три=three=thla ; четыре=four=ghro ; пять=five=yolth ; шесть=six=shog ; семь=seven=zath ; восемь=eight=nyar ; девять=nine=fhul ; десять=ten=dagh ; сто=hundred=loth ; тысяча=thousand=lhath ; миллион=million=azogh ; миллиард=billion=yogul

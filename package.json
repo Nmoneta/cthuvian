@@ -1,0 +1,15 @@
+{
+  "name": "cthuvian",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A Lovecraftian language: grammar, 3,300-word dictionary and an offline English/Russian translator",
+  "keywords": ["conlang", "constructed-language", "cthulhu", "lovecraft", "translator", "dictionary", "fiction"],
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node site/server.mjs",
+    "test": "node tests/run.mjs",
+    "build": "node tools/build-site.mjs"
+  }
+}

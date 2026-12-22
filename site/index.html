@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cthuvian Translator</title>
+<meta name="description" content="Translate English or Russian into Cthuvian, a Lovecraftian language with its own grammar and 3,300 words.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Cthuvian Translator">
+<meta property="og:description" content="Say anything in the language of the deep. A real grammar, 3,300 words, two alphabets.">
+<meta property="og:url" content="https://nmoneta.github.io/cthuvian/">
+<meta property="og:image" content="https://nmoneta.github.io/cthuvian/preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b2730">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<link rel="modulepreload" href="src/engine.mjs">
+</head>
+<body>
+<canvas id="scene" aria-hidden="true"></canvas>
+<header>
+  <div>
+    <h1 data-t="title">Cthuvian</h1>
+    <p class="motto"><span id="motto" lang="und">Lhun ph'fhtagn.</span> <span data-t="motto">The moon sleeps eternally.</span></p>
+  </div>
+  <button id="ui" class="quiet" type="button">Русский</button>
+</header>
+<main>
+  <section class="panel" id="panel" data-t-label="translator">
+    <div class="side" id="from">
+      <div class="head"><div class="slot"></div></div>
+      <textarea id="in" spellcheck="false" maxlength="5000"></textarea>
+    </div>
+    <button id="swap" type="button"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 8h15m-4-4 4 4-4 4M20 16H5m4 4-4-4 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    <div class="side" id="to">
+      <div class="head"><div class="slot"></div></div>
+      <div id="out" aria-live="polite"></div>
+      <div class="acts"><button id="copy" type="button" data-t="copy"></button><button id="link" type="button" data-t="link"></button></div>
+    </div>
+  </section>
+  <section class="try"><h2 data-t="try"></h2><div id="samples"></div></section>
+  <section><h2 data-t="gloss"></h2><p class="hint" data-t="glossHint"></p><div id="gloss"></div></section>
+</main>
+<footer>
+  <nav><a data-href="grammar" data-t="grammar"></a><a data-href="dictionary" data-t="dictionary"></a><a href="https://github.com/Nmoneta/cthuvian">GitHub</a></nav>
+  <p data-t="privacy"></p>
+  <p><span data-t="forms"></span> <a href="https://opencorpora.org">OpenCorpora</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></p>
+</footer>
+<template id="langs"><fieldset class="seg"><legend data-t="lang"></legend><label><input type="radio" name="lang" value="en"><span lang="en">English</span></label><label><input type="radio" name="lang" value="ru"><span lang="ru">Русский</span></label></fieldset></template>
+<template id="scripts"><b data-t="cth"></b><fieldset class="seg"><legend data-t="abc"></legend><label><input type="radio" name="abc" value="latin"><span data-t="latin"></span></label><label><input type="radio" name="abc" value="cyr"><span data-t="cyr"></span></label></fieldset></template>
+<noscript>This translator needs JavaScript.</noscript>
+<script type="module" src="app.mjs"></script>
+</body>
+</html>

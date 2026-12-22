@@ -21,7 +21,7 @@ function labels() {
   $('#panel').setAttribute('aria-label', t('translator')); $('#in').setAttribute('aria-label', t('src')); $('#in').placeholder = t(st.back ? 'phCth' : 'ph');
   for (const a of ['aria-label', 'title']) $('#swap').setAttribute(a, t('swap'));
   $('#ui').textContent = t('other'); $('#ui').lang = ui === 'ru' ? 'en' : 'ru'; $('#motto').textContent = ui === 'ru' ? "Лхун пх'фхтагн." : "Lhun ph'fhtagn.";
-  $('[data-href=grammar]').href = REPO + (ui === 'ru' ? 'docs/2-grammar.md' : 'docs/en/2-grammar.md'); $('[data-href=dictionary]').href = REPO + 'data/dictionary.csv';
+  $('[data-href=grammar]').href = REPO + (ui === 'ru' ? 'docs/2-grammar.md' : 'docs/en/2-grammar.md'); $('[data-href=dictionary]').href = new URL(ui === 'ru' ? 'ru/dictionary/' : 'dictionary/', document.baseURI);
   $('#samples').replaceChildren(...[...t('samples'), CANON].map(s => { const b = document.createElement('button'); b.type = 'button'; b.textContent = s; b.onclick = () => { st.back = s === CANON; if (!st.back) st.lang = ui; heads(); $('#in').value = s; scene.wake(); go(false); stat('sample-phrase'); $('#panel').scrollIntoView({ block: 'nearest', behavior: 'smooth' }); }; return b; }));
 }
 function heads() {

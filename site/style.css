@@ -72,3 +72,14 @@ a { color: var(--moon); text-underline-offset: 3px; } a:hover { text-decoration-
   #swap { position: relative; left: auto; top: auto; translate: none; justify-self: center; margin: -23px 0; rotate: 90deg; }
   #gloss { gap: 22px 26px; } .part i { font-size: 24px; }
 }
+
+/* страница словаря */
+.dict header { display: block; min-height: 0; } .dict nav { display: flex; gap: 26px; font-size: 17px; margin-bottom: 26px; }
+.dict h1 { font-size: clamp(40px, 7vw, 72px); } .dict header p { font: 20px/1.45 var(--book); max-width: 60ch; margin: 14px 0 40px; }
+.dict main { padding-bottom: 60px; } .dict ul { list-style: none; margin: 0; padding: 0; columns: 300px; column-gap: 40px; }
+.dict li { break-inside: avoid; padding: 7px 0; border-bottom: 1px solid var(--edge); overflow-wrap: anywhere; }
+.dict b { font: 20px/1.3 var(--book); color: var(--moon); margin-left: 6px; } .dict i { font: 16px/1.3 var(--book); color: var(--dim); margin-left: 4px; }
+.dict .phrases b, .dict .phrases i { display: block; margin: 2px 0 0; }
+.dict h3 { font: 400 34px/1 var(--book); margin: 34px 0 8px; } .dict [hidden] { display: none; }
+.dict .letter { content-visibility: auto; contain-intrinsic-size: auto 900px; }
+#find { width: min(420px, 100%); font: 20px/1.3 var(--book); padding: 10px 14px; color: var(--text); background: var(--sea); border: 1px solid var(--line); border-radius: 3px; } #find::placeholder { color: var(--dim); }

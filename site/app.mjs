@@ -3,18 +3,14 @@ import { Translator } from './src/engine.mjs';
 import { toCyr } from './src/phono.mjs';
 import { startScene } from './scene.mjs';
 import { stat } from './stats.mjs';
+import { S } from './text.mjs';
 
 const $ = s => document.querySelector(s), REPO = 'https://github.com/Nmoneta/cthuvian/blob/main/';
-const S = {
-  en: { title: 'Cthuvian', page: 'Cthuvian Translator', motto: 'The moon sleeps eternally.', translator: 'Translator', lang: 'Language', abc: 'Alphabet', cth: 'Cthuvian', latin: 'Latin', cyr: 'Cyrillic', swap: 'Swap languages', src: 'Text to translate', ph: 'Type something. It is listening.', phCth: 'Type or paste Cthuvian', copy: 'Copy translation', link: 'Copy link', copied: 'Copied', nocopy: 'Could not copy', try: 'Try a phrase', gloss: 'How the words are built', glossHint: 'Apostrophes mark the seams. The root carries the meaning, the pieces around it do the grammar.', fresh: 'new word', none: 'not in the dictionary', loading: 'Waking up…', fail: 'The dictionary did not load. Check your connection and reload the page.', bad: 'Could not translate this text.', grammar: 'Grammar', dictionary: 'Dictionary', privacy: 'Everything is translated in your browser. Your text is not sent anywhere. Visits and button presses are counted by GoatCounter, without cookies.', forms: 'Russian word forms:', other: 'Русский',
-    samples: ['The witch brewed a black potion in the cauldron.', 'Do not wake the ancient god!', 'The moon sleeps forever.', 'If you open the book, you will die.', 'Who stole my broom?'] },
-  ru: { title: 'Ктувийский', page: 'Ктувийский переводчик', motto: 'Луна спит вечно.', translator: 'Переводчик', lang: 'Язык', abc: 'Алфавит', cth: 'Ктувийский', latin: 'Латиница', cyr: 'Кириллица', swap: 'Поменять языки местами', src: 'Текст для перевода', ph: 'Напиши что-нибудь. Оно слушает.', phCth: 'Напиши или вставь текст на ктувийском', copy: 'Скопировать перевод', link: 'Скопировать ссылку', copied: 'Скопировано', nocopy: 'Не удалось скопировать', try: 'Попробуй фразу', gloss: 'Как устроены слова', glossHint: 'Апостроф отмечает швы. Корень несёт смысл, а части вокруг него отвечают за грамматику.', fresh: 'новое слово', none: 'нет в словаре', loading: 'Просыпается…', fail: 'Словарь не загрузился. Проверь интернет и обнови страницу.', bad: 'Не получилось перевести этот текст.', grammar: 'Грамматика', dictionary: 'Словарь', privacy: 'Перевод идёт прямо в браузере. Твой текст никуда не отправляется. Посещения и нажатия кнопок считает GoatCounter, без cookies.', forms: 'Формы русских слов:', other: 'English',
-    samples: ['Ведьма варила в котле чёрное зелье.', 'Не буди древнего бога!', 'Луна спит вечно.', 'Если ты откроешь книгу, ты умрёшь.', 'Кто украл мою метлу?'] },
-};
 const CANON = "Ph'nglui mglw'nafh Cthulhu R'lyeh wgah'nagl fhtagn.";
 const store = { get(k) { try { return localStorage.getItem('cthuvian-' + k); } catch { return null; } }, set(k, v) { try { localStorage.setItem('cthuvian-' + k, v); } catch { /* хранилище закрыто: работаем без него */ } } };
 
-let ui = store.get('ui') || (navigator.language.startsWith('ru') ? 'ru' : 'en');
+// у русской страницы свой адрес /ru/, на ней язык задан заранее
+let ui = document.documentElement.dataset.ui || store.get('ui') || (navigator.language.startsWith('ru') ? 'ru' : 'en');
 const st = { lang: ui, back: false, abc: 'latin' }; // back: с ктувийского
 let T = null, saved = 0, last = null, failed = '', timer;
 const t = k => S[ui][k];
